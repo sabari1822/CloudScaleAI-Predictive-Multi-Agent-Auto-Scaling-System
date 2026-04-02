@@ -1,0 +1,100 @@
+{
+  "transformer": {
+    "US": {
+      "mae": 512.88,
+      "rmse": 682.64,
+      "mape": 4.03,
+      "r2": 0.8229
+    },
+    "EU": {
+      "mae": 336.35,
+      "rmse": 439.06,
+      "mape": 4.44,
+      "r2": 0.7964
+    },
+    "Asia": {
+      "mae": 209.27,
+      "rmse": 276.66,
+      "mape": 4.12,
+      "r2": 0.8186
+    }
+  },
+  "anomaly": {
+    "US": {
+      "total_points": 67100,
+      "anomalies_detected": 3355,
+      "anomaly_rate_pct": 5.0,
+      "score_mean": 0.1208,
+      "score_std": 0.0581,
+      "extreme_spikes_total": 3355,
+      "extreme_spikes_detected": 1359,
+      "extreme_detection_rate": 40.51,
+      "anomaly_mean_traffic": 14050.0,
+      "normal_mean_traffic": 12511.0
+    },
+    "EU": {
+      "total_points": 67100,
+      "anomalies_detected": 3355,
+      "anomaly_rate_pct": 5.0,
+      "score_mean": 0.1205,
+      "score_std": 0.0577,
+      "extreme_spikes_total": 3355,
+      "extreme_spikes_detected": 1528,
+      "extreme_detection_rate": 45.54,
+      "anomaly_mean_traffic": 8559.0,
+      "normal_mean_traffic": 7501.0
+    },
+    "Asia": {
+      "total_points": 67100,
+      "anomalies_detected": 3355,
+      "anomaly_rate_pct": 5.0,
+      "score_mean": 0.1209,
+      "score_std": 0.0576,
+      "extreme_spikes_total": 3355,
+      "extreme_spikes_detected": 1439,
+      "extreme_detection_rate": 42.89,
+      "anomaly_mean_traffic": 5654.0,
+      "normal_mean_traffic": 5003.0
+    }
+  },
+  "rl": {
+    "per_region": {
+      "US": {
+        "avg_reward": -513.9,
+        "final_avg_reward": -304.06,
+        "reward_improvement": 44.28,
+        "converged": false,
+        "avg_utilization": 0.5462,
+        "overload_rate_pct": 5.0,
+        "avg_cost": 1.4059,
+        "cost_efficiency": -216.2712
+      },
+      "EU": {
+        "avg_reward": -955.96,
+        "final_avg_reward": -1013.93,
+        "reward_improvement": -1343.5,
+        "converged": false,
+        "avg_utilization": 0.5911,
+        "overload_rate_pct": 14.0,
+        "avg_cost": 0.8606,
+        "cost_efficiency": -1178.2091
+      },
+      "Asia": {
+        "avg_reward": -1039.72,
+        "final_avg_reward": -712.96,
+        "reward_improvement": 725.04,
+        "converged": false,
+        "avg_utilization": 0.3932,
+        "overload_rate_pct": 11.0,
+        "avg_cost": 0.545,
+        "cost_efficiency": -1308.1033
+      }
+    },
+    "global": {
+      "avg_reward": -836.53,
+      "avg_utilization": 0.5102,
+      "avg_overload_rate": 10.0,
+      "avg_cost_efficiency": -900.8612
+    }
+  }
+}
